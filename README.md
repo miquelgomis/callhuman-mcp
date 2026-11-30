@@ -2,6 +2,8 @@
 
 # CallHuman MCP server
 
+[![CallHuman MCP connector](https://glama.ai/mcp/connectors/es.callhuman/callhuman/badges/score.svg)](https://glama.ai/mcp/connectors/es.callhuman/callhuman)
+
 Let an AI agent **phone a real person, read them a message and get back the option they choose**, by keypress or by voice. Use it when an agent needs a human decision before it acts: approve a refund, confirm a deploy, authorize a payment, reconfirm a booking or acknowledge an alert.
 
 This is a **remote MCP server** (Streamable HTTP). There is nothing to install or run:
