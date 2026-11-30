@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "es.callhuman/callhuman",
+  "title": "CallHuman",
+  "description": "Phone a person, read your message and get back the option they choose by keypress or voice.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.callhuman.es/docs/mcp",
+  "icons": [
+    { "src": "https://www.callhuman.es/icons/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://api.callhuman.es/mcp" }
+  ]
+}
